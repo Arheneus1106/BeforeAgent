@@ -1,6 +1,6 @@
-# Before Agent
+# BeforeAgent
 
-Open one trusted local project folder in desktop VS Code. Finish any running edits, then click **Checkpoint** in the status bar and wait for confirmation before submitting your AI prompt. When the agent finishes, click **Roll Back** and confirm to restore the most recent manual checkpoint. To recover the rejected implementation or revisit an older checkpoint, run **Before Agent: Restore from History** from the Command Palette.
+Open one trusted local project folder in desktop VS Code. Finish any running edits, then click **Checkpoint** in the status bar and wait for confirmation before submitting your AI prompt. When the agent finishes, click **Roll Back** and confirm to restore the most recent manual checkpoint. To recover the rejected implementation or revisit an older checkpoint, run **BeforeAgent: Restore from History** from the Command Palette.
 
 Each checkpoint saves the current files, including uncommitted and untracked files, binary assets and empty directories. Rollback restores modified and deleted files and removes included files created later. Named dirty editors in the project are saved first. Close or pause other tools writing to the folder while saving or restoring. If a restore fails partway, resolve the reported problem and retry, or select the pre-rollback copy from history.
 

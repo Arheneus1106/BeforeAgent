@@ -17,7 +17,7 @@ function activate(context) {
     busy = true;
     try {
       const folders = vscode.workspace.workspaceFolders || [];
-      if (folders.length !== 1 || folders[0].uri.scheme !== 'file') throw Error('Open one local project folder to use Before Agent.');
+      if (folders.length !== 1 || folders[0].uri.scheme !== 'file') throw Error('Open one local project folder to use BeforeAgent.');
       const root = await fs.realpath(folders[0].uri.fsPath);
       await fs.mkdir(context.globalStorageUri.fsPath, { recursive: true, mode: 0o700 });
       const storage = await fs.realpath(context.globalStorageUri.fsPath);
@@ -52,8 +52,8 @@ function activate(context) {
           await restore(root, store, id);
         }
       });
-      vscode.window.showInformationMessage(action === 'save' ? 'Checkpoint saved. You can start the agent.' : 'Project restored. The previous version is available in Before Agent history.');
-    } catch (e) { vscode.window.showErrorMessage('Before Agent: ' + e.message); }
+      vscode.window.showInformationMessage(action === 'save' ? 'Checkpoint saved. You can start the agent.' : 'Project restored. The previous version is available in BeforeAgent history.');
+    } catch (e) { vscode.window.showErrorMessage('BeforeAgent: ' + e.message); }
     finally { busy = false; }
   }
   for (const [action, label, priority] of [['save', '$(bookmark) Checkpoint', 51], ['restore', '$(discard) Roll Back', 50], ['history']]) {

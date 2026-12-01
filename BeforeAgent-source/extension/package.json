@@ -1,6 +1,6 @@
 {
-  "name": "riu-project-checkpoint",
-  "displayName": "RIU",
+  "name": "beforeagent",
+  "displayName": "BeforeAgent",
   "description": "Save a local checkpoint before an AI edit and roll back when needed.",
   "icon": "images/icon.png",
   "publisher": "VidurSharma",
@@ -24,15 +24,15 @@
     "commands": [
       {
         "command": "beforeAgent.save",
-        "title": "Before Agent: Save Checkpoint"
+        "title": "BeforeAgent: Save Checkpoint"
       },
       {
         "command": "beforeAgent.restore",
-        "title": "Before Agent: Roll Back"
+        "title": "BeforeAgent: Roll Back"
       },
       {
         "command": "beforeAgent.history",
-        "title": "Before Agent: Restore from History"
+        "title": "BeforeAgent: Restore from History"
       }
     ]
   }
