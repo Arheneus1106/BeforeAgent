@@ -4,7 +4,10 @@
   "description": "Save a local checkpoint before an AI edit and roll back when needed.",
   "icon": "images/icon.png",
   "publisher": "VidurSharma",
-  "version": "0.1.1",
+  "version": "0.1.2",
+  "categories": [
+    "AI"
+  ],
   "engines": {
     "vscode": "^1.85.0"
   },
